@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences & Activities - Uva Trails</title>
+    <meta name="description" content="Discover the best activities in Uva Province. Try mountain trekking, camping under the stars, traditional tea harvesting, and wildlife safaris.">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/logo.jpg" alt="Uva Trails Logo">
+                <span>UVA TRAILS</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="activities.html" class="nav-link active">Activities</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero" style="background-image: linear-gradient(180deg, rgba(16, 28, 24, 0.7) 0%, var(--bg-main) 100%), url('assets/dunhinda.jpg'); background-size: cover; background-position: center;">
+        <div class="container">
+            <h1 class="reveal active">Travel Experiences</h1>
+            <p class="reveal active">Immerse yourself in authentic adventures. Feel the raw energy of the waterfalls and learn ancient customs.</p>
+        </div>
+    </section>
+
+    <!-- Interactive Tabs Section -->
+    <section class="section-padding">
+        <div class="container">
+            <!-- Tabs Controls -->
+            <div class="tabs-control reveal">
+                <button class="tab-btn active" data-tab="trekking">Trekking & Camping</button>
+                <button class="tab-btn" data-tab="tea">Tea Heritage</button>
+                <button class="tab-btn" data-tab="wildlife">Wildlife Safari</button>
+            </div>
+
+            <!-- Tab Panel 1: Trekking -->
+            <div id="trekking" class="tab-panel active reveal">
+                <div class="panel-text">
+                    <h2>Trek Majestic Peaks</h2>
+                    <p>Uva's geographical topography offers some of the most spectacular hikes in all of South Asia. Scaled summits, dense ridge forests, and camping under the stars will give you memories of a lifetime.</p>
+                    <ul class="experience-bullets">
+                        <li><i class="fa-solid fa-circle-check"></i> Guided treks up Ella Rock and Adams Peak trail</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Premium ridge-top camping gear included</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Evening campfire and stargazing programs</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Book Hiking Guide</a>
+                </div>
+                <div class="panel-image">
+                    <img src="assets/liptons-seat.jpg" alt="Trekking in hills">
+                </div>
+            </div>
+
+            <!-- Tab Panel 2: Tea Heritage -->
+            <div id="tea" class="tab-panel reveal">
+                <div class="panel-text">
+                    <h2>The Art of Ceylon Tea</h2>
+                    <p>Step onto the rolling green fields and learn the intricate process of picking, processing, and tasting the finest tea in the world. Explore vintage British-era factories that still run today.</p>
+                    <ul class="experience-bullets">
+                        <li><i class="fa-solid fa-circle-check"></i> Hands-on tea leaf plucking experience</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Private tour of historical tea processing plants</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Masterclass tea tasting with resident specialists</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Book Tea Tour</a>
+                </div>
+                <div class="panel-image">
+                    <img src="assets/liptons-seat.jpg" alt="Tea factory and estate grounds" style="filter: brightness(0.9) contrast(1.1);">
+                </div>
+            </div>
+
+            <!-- Tab Panel 3: Wildlife -->
+            <div id="wildlife" class="tab-panel reveal">
+                <div class="panel-text">
+                    <h2>Wildlife Safaris</h2>
+                    <p>Flanked by several national reserves, Uva offers excellent opportunities to watch majestic Sri Lankan elephants, leopards, and countless endemic birds in their natural wild habitats.</p>
+                    <ul class="experience-bullets">
+                        <li><i class="fa-solid fa-circle-check"></i> Open-top 4x4 jeep safari with expert trackers</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Excellent sightings of elephants, deer, and eagles</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Support conservation efforts and community parks</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary">Book Safari Jeep</a>
+                </div>
+                <div class="panel-image">
+                    <img src="assets/dunhinda.jpg" alt="Jungle wildlife trail background" style="filter: hue-rotate(30deg);">
+                </div>
+            </div>
+
+            <!-- Custom Visual Gallery -->
+            <div class="section-header reveal" style="margin-top: 100px; margin-bottom: 20px;">
+                <span class="sub-title">Gallery</span>
+                <h2>Moments from Uva Trails</h2>
+                <p>Real captures from visitors exploring the heights, waterfalls, and tea estates.</p>
+            </div>
+
+            <div class="gallery-grid reveal">
+                <div class="gallery-item">
+                    <img src="assets/nine-arch.jpg" alt="Gallery Photo 1">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/dunhinda.jpg" alt="Gallery Photo 2">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/liptons-seat.jpg" alt="Gallery Photo 3">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="assets/nine-arch.jpg" alt="Gallery Photo 4" style="filter: grayscale(0.2) contrast(1.1);">
+                    <div class="gallery-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                        <img src="assets/logo.jpg" alt="Uva Trails Logo">
+                        <span>UVA TRAILS</span>
+                    </a>
+                    <p>Promoting sustainable eco-tourism, cultural awareness, and environmental preservation in the Uva Province of Sri Lanka.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="activities.html">Travel Activities</a></li>
+                        <li><a href="about.html">Our Heritage</a></li>
+                        <li><a href="contact.html">Plan a Visit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html#timeline">History Timeline</a></li>
+                        <li><a href="index.html#tour-estimator-form">Cost Estimator</a></li>
+                        <li><a href="contact.html">Support Desk</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info-list">
+                        <li><i class="fa-solid fa-location-dot"></i> Ella Road, Badulla, Sri Lanka</li>
+                        <li><i class="fa-solid fa-phone"></i> +94 55 123 4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@uvatrails.lk</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uva Trails. Built for ICT 142-3 assignment - Uva Wellassa University. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>

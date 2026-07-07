@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Plan Your Uva Trails Journey</title>
+    <meta name="description" content="Reach out to the Uva Trails team. Submit your travel inquiries, request customized guides, or find our local regional office.">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress-bar"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="nav-brand">
+                <img src="assets/logo.jpg" alt="Uva Trails Logo">
+                <span>UVA TRAILS</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+                <li><a href="activities.html" class="nav-link">Activities</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Hero Banner -->
+    <section class="page-hero" style="background-image: linear-gradient(180deg, rgba(16, 28, 24, 0.7) 0%, var(--bg-main) 100%), url('assets/liptons-seat.jpg'); background-size: cover; background-position: center;">
+        <div class="container">
+            <h1 class="reveal active">Contact Us</h1>
+            <p class="reveal active">Got questions? We're here to help you coordinate the perfect eco-trekking or tea heritage vacation.</p>
+        </div>
+    </section>
+
+    <!-- Contact Grid Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="contact-layout">
+                
+                <!-- Contact Info Card & Map -->
+                <div class="contact-details-card reveal">
+                    <div>
+                        <h2>Get In Touch</h2>
+                        <p>Have an inquiry about custom packages, group tours, or guides? Feel free to contact our office or drop us a line using the form.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="method-text">
+                                    <h4>Call Us Directly</h4>
+                                    <p>+94 55 123 4567</p>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="method-text">
+                                    <h4>Email Support</h4>
+                                    <p>info@uvatrails.lk</p>
+                                </div>
+                            </div>
+                            <div class="contact-method-item">
+                                <div class="method-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="method-text">
+                                    <h4>Headquarters</h4>
+                                    <p>Ella Road, Badulla, Uva Province, Sri Lanka</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Stylized SVG Map Placeholder -->
+                    <div class="map-card-placeholder">
+                        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Grid lines to make it look like a map -->
+                            <line x1="10" y1="0" x2="10" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="30" y1="0" x2="30" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="50" y1="0" x2="50" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="70" y1="0" x2="70" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="90" y1="0" x2="90" y2="100" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="0" y1="20" x2="100" y2="20" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="0" y1="40" x2="100" y2="40" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="0" y1="60" x2="100" y2="60" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <line x1="0" y1="80" x2="100" y2="80" stroke="rgba(255,255,255,0.15)" stroke-width="0.5"/>
+                            <!-- Abstract Island outline -->
+                            <path d="M40 10 Q 55 5, 70 12 T 80 40 T 75 75 T 45 90 T 25 80 T 15 50 T 20 20 Z" fill="rgba(235, 171, 35, 0.04)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+                            <!-- Uva Region Outline -->
+                            <path d="M45 40 Q 55 35, 65 42 T 70 60 T 55 70 T 40 60 Z" fill="rgba(235, 171, 35, 0.08)" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="2, 2"/>
+                        </svg>
+                        <div class="map-pin-overlay" style="top: 50%; left: 55%; transform: translate(-50%, -50%);">
+                            <i class="fa-solid fa-location-pin"></i>
+                            <span>Badulla, Uva</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Wrapper -->
+                <div class="contact-form-wrapper reveal">
+                    <!-- Form Element -->
+                    <form id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="John Doe">
+                                <span class="error-text">Please enter your name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email Address</label>
+                                <input type="email" id="contact-email" class="form-control" placeholder="john@example.com">
+                                <span class="error-text">Please enter a valid email.</span>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-subject">Inquiry Subject</label>
+                            <select id="contact-subject" class="form-control">
+                                <option value="" selected disabled>Select Subject</option>
+                                <option value="general">General Travel Inquiry</option>
+                                <option value="hiking">Hiking / Camping Guide</option>
+                                <option value="tea">Tea Heritage Plantation Tour</option>
+                                <option value="custom">Custom Multi-day Package</option>
+                            </select>
+                            <span class="error-text">Please select a subject category.</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" class="form-control" placeholder="Tell us about your travel plans, dates, and number of guests..."></textarea>
+                            <span class="error-text">Message must be at least 10 characters long.</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+
+                    <!-- Successful submission overlay screen -->
+                    <div id="contact-success-state" class="submit-success-state">
+                        <div class="success-icon-box">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3>Inquiry Sent!</h3>
+                        <p>Thank you for contacting Uva Trails. A local travel specialist from Badulla will reach out to you within 24 hours.</p>
+                        <button id="btn-reset-success" class="btn btn-secondary">Send Another Message</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="nav-brand" style="margin-bottom: 20px;">
+                        <img src="assets/logo.jpg" alt="Uva Trails Logo">
+                        <span>UVA TRAILS</span>
+                    </a>
+                    <p>Promoting sustainable eco-tourism, cultural awareness, and environmental preservation in the Uva Province of Sri Lanka.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="destinations.html">Destinations</a></li>
+                        <li><a href="activities.html">Travel Activities</a></li>
+                        <li><a href="about.html">Our Heritage</a></li>
+                        <li><a href="contact.html">Plan a Visit</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html#timeline">History Timeline</a></li>
+                        <li><a href="index.html#tour-estimator-form">Cost Estimator</a></li>
+                        <li><a href="contact.html">Support Desk</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info-list">
+                        <li><i class="fa-solid fa-location-dot"></i> Ella Road, Badulla, Sri Lanka</li>
+                        <li><i class="fa-solid fa-phone"></i> +94 55 123 4567</li>
+                        <li><i class="fa-solid fa-envelope"></i> info@uvatrails.lk</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Uva Trails. Built for ICT 142-3 assignment - Uva Wellassa University. All Rights Reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScripts -->
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
